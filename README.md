@@ -1,22 +1,13 @@
-# Quick AI 🧠
+# PD Quick AI 🧠
 
-A lightweight desktop application for interacting with Azure OpenAI services</p>
+A lightweight desktop application for interacting with IQWise Chat API</p>
 
 ## ✨ Features
 
-Quick AI is a desktop application that provides a clean, distraction-free interface for interacting with Azure OpenAI's language models. It offers two specialized modes:
+Quick AI is a desktop application that provides a clean, distraction-free interface for interacting with IQWise's language models. It offers two specialized modes:
 
 - **General AI Assistant** (F1) - Get answers to questions, generate content, brainstorm ideas
 - **Grammar Correction** (F2) - Polish and improve text in any language
-
-### Configuration
-
-1. Click "Configurações" (Settings) in the top-right corner
-2. Enter your Azure OpenAI:
-   - Endpoint URL
-   - API Key
-   - Deployment Name
-3. Save with Ctrl+S or click the save button
 
 ## 💬 How to Use
 
@@ -47,19 +38,3 @@ Paste text you want to improve and press Ctrl+Enter. The AI will:
 | Shift+Enter | Send prompt |
 | Ctrl+N | Clear & start new prompt |
 | Esc | Minimize window |
-| Ctrl+S | Save settings (in Settings window) |
-
-## 🛠️ Technical Details
-
-Quick AI is built using:
-
-- .NET 9.0 with WPF
-- Azure.AI.OpenAI SDK for API communication
-- Registry-based settings storage
-
-## 📋 Requirements
-
-- Windows 10/11
-- .NET 9.0 Runtime
-- Azure OpenAI API access with a deployed model
-- Minimal system resources (runs well on any modern hardware)
